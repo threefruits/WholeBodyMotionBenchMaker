@@ -1,0 +1,22 @@
+{
+  "workload_sha256": "9593c4015270c96b23466a153f46930905ce28c67e8d1f55067c3a819ce74568",
+  "args": {
+    "command": "static",
+    "suite": "hard",
+    "scene": "all",
+    "mode": "both",
+    "variant": "all",
+    "budget": 4000000,
+    "seed": 20,
+    "seeds": 5,
+    "repeat": 1,
+    "out": "results/hard-static"
+  },
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.11.15",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+  "python_source_sha256": "96bd90f42cc081dd5a647959f243c09beb145152450bf171b7c4b6fa2997ff1d",
+  "width": 8,
+  "suite_sha256": "6168e85847b93b8fef6e17373dc22a051c4a835778e96a5e05ec2ee9ff54095c",
+  "binary_sha256": "13ffee1672e9732e34316e4720c335b609b36ec060ecbf537e780ef20e1d8d23"
+}

@@ -1,0 +1,16 @@
+[project]
+name = "whole-body-motion-bench-maker"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy>=1.26", "scipy>=1.12", "pybind11>=2.13", "pybullet==3.2.7", "pillow>=10"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff"]
+
+[tool.ruff]
+extend-exclude = ["third_party"]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

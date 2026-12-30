@@ -1,0 +1,20 @@
+{
+  "args": {
+    "command": "static",
+    "scene": "cafe",
+    "mode": "mobile",
+    "variant": "4",
+    "budget": 5000,
+    "seed": 1,
+    "seeds": 1,
+    "repeat": 1,
+    "out": "results/cafe-retry"
+  },
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.11.15",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+  "python_source_sha256": "a8ab52356d829cfb36953ab4a3bf8f072971ce200cd75d392d0ab79f7b51fbec",
+  "width": 8,
+  "suite_sha256": "6168e85847b93b8fef6e17373dc22a051c4a835778e96a5e05ec2ee9ff54095c",
+  "binary_sha256": "2201db7d02e47e4519db95448688d4c4639fd2635df12019dea2adfb0e90d3c6"
+}

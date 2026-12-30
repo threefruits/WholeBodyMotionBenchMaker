@@ -1,0 +1,17 @@
+{
+  "status": {
+    "completed": 13,
+    "sweep_conflict": 8,
+    "tick_limit": 3
+  },
+  "response_ns": {
+    "p50": 3758745.0,
+    "p95": 126874355.35,
+    "p99": 145078233.99999994
+  },
+  "invalidations": 34,
+  "searches": 613,
+  "placements": 35,
+  "ticks": 2100,
+  "deadline_misses": 512
+}

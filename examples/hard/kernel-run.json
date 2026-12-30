@@ -1,0 +1,23 @@
+{
+  "workload_sha256": "bc421da5e80f19142633c4df8571b87299bd67f6bc81308bbfcedf2f940ca18b",
+  "args": {
+    "command": "kernel",
+    "suite": "hard",
+    "scene": "cafe",
+    "passes": 3,
+    "mode": "both",
+    "variant": "0",
+    "budget": 4000000,
+    "seed": 0,
+    "seeds": 1,
+    "repeat": 1,
+    "out": "results/hard-kernel"
+  },
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.11.15",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+  "python_source_sha256": "a8922ee7c2f58223499143163ea9ecfc49489aacc6f59944dca7eeb8fbe218d7",
+  "width": 8,
+  "suite_sha256": "6168e85847b93b8fef6e17373dc22a051c4a835778e96a5e05ec2ee9ff54095c",
+  "binary_sha256": "13ffee1672e9732e34316e4720c335b609b36ec060ecbf537e780ef20e1d8d23"
+}
